@@ -1,0 +1,146 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+
+/* Base custom container to match 80% width exactly as original */
+.custom-container {
+    width: 80%;
+    margin: auto;
+}
+
+/* Nav */
+.custom-nav-link {
+    text-decoration: none;
+    color: #5C5F6A;
+    transition: all 0.8s;
+}
+
+.custom-nav-link:hover {
+    color: gray;
+}
+
+.search-box {
+    border: solid 1px #E6E7E8;
+}
+
+.search-box:hover {
+    border: solid 2px #0E1422;
+}
+
+/* Hero */
+.hero {
+    height: 440px;
+    background-color: #F6F6F6;
+}
+
+.hero-btn {
+    height: 44px;
+    width: 183px;
+    background-color: #0E1422;
+    transition: all 0.4s;
+}
+
+.hero-btn:hover {
+    background-color: #5C5F6A;
+}
+
+/* Maintain exact absolute positions for hero images */
+.Ellipse {
+    width: 340px;
+    height: 340px;
+    margin-top: 89px;
+    position: absolute;
+    left: 922px;
+    z-index: 1;
+}
+
+.hero-img {
+    width: 255px;
+    height: 382px;
+    margin-top: 58px;
+    position: absolute;
+    left: 968px;
+    z-index: 2;
+} 
+
+.Burst {
+    width: 38px;
+    height: 37.32px;
+    margin-top: 92.32px;
+    position: absolute;
+    left: 930px;
+    z-index: 3;
+}
+
+/* Categories Section */
+.main-categories {
+    background-color: #F6F6F6;
+    height: 304px;
+    margin: 100px 0; 
+}
+
+.categories-btn {
+    height: 44px;
+    width: 183px;
+    background-color: #0E1422;
+    transition: all 0.4s;
+}
+
+.categories-btn:hover {
+    background-color: #5C5F6A;
+}
+
+/* Featured Badge */
+.featured-badge {
+    background-color: #FFFFFF;
+    border: solid 1px #E9E9EB;
+    width: 92px;
+    height: 31px;
+    border-radius: 15px;
+}
+
+/* Footer */
+.footer {
+    background-color: #F6F6F6;
+    height: 200px;
+    margin-top: 120px;
+}
+
+.footer-input {
+    width: 320px;
+    height: 45px;
+    border-radius: 2px;
+    padding: 10px;
+    border: solid 1px blue;
+    outline: none;
+}
+
+.subscribe-btn {
+    background-color: #0E1422;
+    width: 116px;
+    height: 44px;
+    border-radius: 4px;
+    transition: all 0.4s;
+}
+
+.subscribe-btn:hover {
+    background-color: #5C5F6A;
+}
+
+.the-end {
+    height: 79px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+/* Card images */
+.product-img {
+    width: 248px;
+    height: 312px;
+    border-radius: 4px;
+    object-fit: cover;
+}
